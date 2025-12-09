@@ -41,11 +41,11 @@ const Testimonials = () => {
                 <img src={user_4} alt="" />
                 <div>
                   <h3>Tausif Ahmad</h3>
-                  <span>Edusity,India</span>
+                  <span>EduPro,India</span>
                 </div>
               </div>
               <p>
-                Choosing to pursue my degree at Edusity was one of the best
+                Choosing to pursue my degree at EduPro was one of the best
                 decisions I have made. The supportive community, state-of the
                 art facilities, and commitment to academic excellence have truly
                 exceeded my expactations
@@ -58,11 +58,11 @@ const Testimonials = () => {
                 <img src={user_2} alt="" />
                 <div>
                   <h3>Tausif Ahmad</h3>
-                  <span>Edusity,India</span>
+                  <span>EduPro,India</span>
                 </div>
               </div>
               <p>
-                Choosing to pursue my degree at Edusity was one of the best
+                Choosing to pursue my degree at EduPro was one of the best
                 decisions I have made. The supportive community, state-of the
                 art facilities, and commitment to academic excellence have truly
                 exceeded my expactations
@@ -75,11 +75,11 @@ const Testimonials = () => {
                 <img src={user_3} alt="" />
                 <div>
                   <h3>Tausif Ahmad</h3>
-                  <span>Edusity,India</span>
+                  <span>EduPro,India</span>
                 </div>
               </div>
               <p>
-                Choosing to pursue my degree at Edusity was one of the best
+                Choosing to pursue my degree at EduPro was one of the best
                 decisions I have made. The supportive community, state-of the
                 art facilities, and commitment to academic excellence have truly
                 exceeded my expactations
@@ -93,11 +93,11 @@ const Testimonials = () => {
 
                 <div>
                   <h3>Tausif Ahmad</h3>
-                  <span>Edusity,India</span>
+                  <span>EduPro,India</span>
                 </div>
               </div>
               <p>
-                Choosing to pursue my degree at Edusity was one of the best
+                Choosing to pursue my degree at EduPro was one of the best
                 decisions I have made. The supportive community, state-of the
                 art facilities, and commitment to academic excellence have truly
                 exceeded my expactations
@@ -110,11 +110,11 @@ const Testimonials = () => {
                 <img src={user_5} alt="" />
                 <div>
                   <h3>Tausif Ahmad</h3>
-                  <span>Edusity,India</span>
+                  <span>EduPro,India</span>
                 </div>
               </div>
               <p>
-                Choosing to pursue my degree at Edusity was one of the best
+                Choosing to pursue my degree at EduPro was one of the best
                 decisions I have made. The supportive community, state-of the
                 art facilities, and commitment to academic excellence have truly
                 exceeded my expactations

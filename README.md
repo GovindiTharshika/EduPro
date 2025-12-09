@@ -1,8 +1,14 @@
-# React + Vite
+# EduPro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive educational institution website built with React and Vite. EduPro showcases programs, campus facilities, testimonials, and provides easy contact channels for prospective students.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Responsive Design**: Fully responsive layout that works seamlessly across all devices
+- **Modern UI**: Clean and professional interface using React components
+- **Fast Performance**: Optimized with Vite for quick builds and development
+- **Component-Based Architecture**: Modular and maintainable code structure
+- **Video Integration**: Embedded video player for campus tours and promotional content
+- **Dynamic Content**: Easy-to-update sections for programs, campus info, and testimonials
+- **Contact Integration**: Built-in contact form for student inquiries
+- **Testimonials**: Showcase student success stories and reviews
